@@ -1,0 +1,1 @@
+{"name":"family-portal","private":true,"type":"module","scripts":{"deploy":"wrangler deploy","check":"wrangler deploy --dry-run"},"devDependencies":{"wrangler":"4.177.0"}}
